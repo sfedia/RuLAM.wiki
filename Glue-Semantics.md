@@ -1,3 +1,4 @@
+## Intro
 * Glue Semantics (Glue) is a general framework for semantic composition and the syntax–semantics interface.
 * The framework grew out of an interdisciplinary collaboration at the intersection of formal linguistics, formal logic, and computer science.
 * Glue assumes a separate level of syntax; this can be any syntactic framework in which syntactic structures have heads.
@@ -10,3 +11,5 @@
   1. flexible composition
   1. autonomy of syntax
   1. syntax/semantics non-isomorphism.
+## Pairing with syntactic frameworks
+Glue assumes a commutative logic for semantic composition (i.e., order does not matter). This means that Glue needs to be paired with some independent syntactic framework.
